@@ -1,0 +1,396 @@
+{
+  "about": "The bundled photographs of this starter: real stock photographs from Pexels, under the Pexels licence (not MIT) — see PHOTOS.md. `master` names the original file, kept outside the repository (the collection's git-ignored masters/ folder); `crop` and `retouch` are in the original's pixels. scripts/process-photos.mjs turns each into public/photos/<id>-<width>.avif|webp and src/site/photos.generated.ts. Retouching is non-generative only: a light blur over printed words on two book covers and two book spines.",
+  "photos": [
+    {
+      "id": "saw",
+      "master": "pexels-30907887.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 30907887,
+        "page": "https://www.pexels.com/photo/close-up-of-hand-sawing-wood-indoors-30907887/",
+        "photographer": "Đậu Photograph",
+        "profile": "https://www.pexels.com/@dauphotographer/"
+      },
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 4024,
+        "height": 5030
+      },
+      "widths": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "alt": "A hand holds a board steady on a workbench while a pull saw cuts across its end, in warm workshop light."
+    },
+    {
+      "id": "chisel",
+      "master": "pexels-7109997.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 7109997,
+        "page": "https://www.pexels.com/photo/a-person-using-a-chisel-7109997/",
+        "photographer": "Daniel Reche",
+        "profile": "https://www.pexels.com/@daniel-reche-718241/"
+      },
+      "widths": [
+        640,
+        1024,
+        1600
+      ],
+      "alt": "Hands paring a slot in a hardwood rail with a chisel, beside a hand plane, a steel rule and shavings on the bench."
+    },
+    {
+      "id": "plane",
+      "master": "pexels-7109995.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 7109995,
+        "page": "https://www.pexels.com/photo/a-person-using-a-wood-planer-7109995/",
+        "photographer": "Daniel Reche",
+        "profile": "https://www.pexels.com/@daniel-reche-718241/"
+      },
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 4500,
+        "height": 3000
+      },
+      "widths": [
+        640,
+        1024,
+        1600
+      ],
+      "alt": "Seen from above, two hands push a hand plane along a board; curled shavings lie on the bench beside a chisel and a hammer."
+    },
+    {
+      "id": "marking",
+      "master": "pexels-5973911.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 5973911,
+        "page": "https://www.pexels.com/photo/crop-man-using-ruler-in-workshop-5973911/",
+        "photographer": "Ono Kosuki",
+        "profile": "https://www.pexels.com/@ono-kosuki/"
+      },
+      "widths": [
+        640,
+        1024,
+        1600
+      ],
+      "alt": "Close-up of hands marking a line on a pale timber board with a pencil against a steel rule."
+    },
+    {
+      "id": "oiling",
+      "master": "pexels-5974333.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 5974333,
+        "page": "https://www.pexels.com/photo/craftsman-smearing-wooden-plank-with-oil-5974333/",
+        "photographer": "Ono Kosuki",
+        "profile": "https://www.pexels.com/@ono-kosuki/"
+      },
+      "widths": [
+        640,
+        1024,
+        1600
+      ],
+      "alt": "A hand brushes oil along a pale planed board resting on a wider slab, in afternoon light."
+    },
+    {
+      "id": "chisels",
+      "master": "pexels-5973920.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 5973920,
+        "page": "https://www.pexels.com/photo/joinery-picking-chisel-in-workshop-5973920/",
+        "photographer": "Ono Kosuki",
+        "profile": "https://www.pexels.com/@ono-kosuki/"
+      },
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 5000,
+        "height": 3593
+      },
+      "widths": [
+        640,
+        1024,
+        1600
+      ],
+      "alt": "A hand takes one chisel from a row of seven wooden-handled chisels in a wall rack."
+    },
+    {
+      "id": "kitchen",
+      "master": "pexels-7303850.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 7303850,
+        "page": "https://www.pexels.com/photo/person-opening-a-wooden-cabinet-7303850/",
+        "photographer": "Cup of Couple",
+        "profile": "https://www.pexels.com/@cup-of-couple/"
+      },
+      "crop": {
+        "left": 1900,
+        "top": 0,
+        "width": 4820,
+        "height": 4480
+      },
+      "widths": [
+        640,
+        1024,
+        1600
+      ],
+      "alt": "A hand opens a pale timber wall cupboard of cups and plates above a run of oak-veneered kitchen units and a steel sink."
+    },
+    {
+      "id": "drawer",
+      "master": "pexels-5033522.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 5033522,
+        "page": "https://www.pexels.com/photo/spoons-inside-a-kitchen-cabinet-5033522/",
+        "photographer": "Luis Kuthe",
+        "profile": "https://www.pexels.com/@luis-kuthe-3099301/"
+      },
+      "crop": {
+        "left": 1315,
+        "top": 723,
+        "width": 1753,
+        "height": 1325
+      },
+      "widths": [
+        640,
+        1024,
+        1600
+      ],
+      "alt": "An open drawer in a white kitchen unit, fitted with timber dividers holding spoons."
+    },
+    {
+      "id": "larder",
+      "master": "pexels-8175333.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 8175333,
+        "page": "https://www.pexels.com/photo/a-close-up-shot-of-glass-jars-on-shelves-8175333/",
+        "photographer": "Ron Lach",
+        "profile": "https://www.pexels.com/@ron-lach/"
+      },
+      "widths": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "alt": "Glass jars of salt and walnuts and a stack of dark plates on two pale plywood cupboard shelves."
+    },
+    {
+      "id": "alcove",
+      "master": "pexels-6835056.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 6835056,
+        "page": "https://www.pexels.com/photo/tv-and-fireplace-in-room-6835056/",
+        "photographer": "Curtis Adams",
+        "profile": "https://www.pexels.com/@curtis-adams-1694007/"
+      },
+      "crop": {
+        "left": 3010,
+        "top": 0,
+        "width": 2462,
+        "height": 3648
+      },
+      "widths": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "alt": "A white painted alcove unit beside a fireplace: open shelves with plants and jars above cupboards with black handles."
+    },
+    {
+      "id": "chimney",
+      "master": "pexels-28345539.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 28345539,
+        "page": "https://www.pexels.com/photo/stone-fireplace-28345539/",
+        "photographer": "Vale Bocchi",
+        "profile": "https://www.pexels.com/@valebocchi/"
+      },
+      "crop": {
+        "left": 0,
+        "top": 420,
+        "width": 4160,
+        "height": 4400
+      },
+      "retouch": [
+        {
+          "left": 3340,
+          "top": 1800,
+          "width": 515,
+          "height": 250,
+          "blur": 14,
+          "why": "printed titles on two book spines"
+        }
+      ],
+      "widths": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "alt": "Built-in shelves, plastered and painted, in the recess beside a fireplace with a rough timber beam for a mantel, a stone jamb and a stone hearth."
+    },
+    {
+      "id": "dressing",
+      "master": "pexels-6585750.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 6585750,
+        "page": "https://www.pexels.com/photo/interior-of-wardrobe-with-many-shelves-6585750/",
+        "photographer": "Max Vakhtbovych",
+        "profile": "https://www.pexels.com/@artbovich/"
+      },
+      "widths": [
+        640,
+        1024,
+        1600
+      ],
+      "alt": "An empty walk-in dressing room: dark grey cabinetry with pale timber shelves, rows of drawers and a lit hanging space."
+    },
+    {
+      "id": "tall-cupboard",
+      "master": "pexels-6585605.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 6585605,
+        "page": "https://www.pexels.com/photo/interior-of-modern-room-with-wooden-cabinet-and-shelves-6585605/",
+        "photographer": "Max Vakhtbovych",
+        "profile": "https://www.pexels.com/@artbovich/"
+      },
+      "crop": {
+        "left": 2700,
+        "top": 600,
+        "width": 3100,
+        "height": 4000
+      },
+      "widths": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "alt": "A tall deep-blue cupboard with timber edges beside a column of floating timber shelves in a pale, empty room."
+    },
+    {
+      "id": "window-seat",
+      "master": "pexels-15226810.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 15226810,
+        "page": "https://www.pexels.com/photo/bench-seat-with-a-bookshelf-in-a-window-bay-15226810/",
+        "photographer": "Rahul Pundir",
+        "profile": "https://www.pexels.com/@rahul-pundir-1268037/"
+      },
+      "widths": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "alt": "A cushioned window seat built into a bay, with a stack of square bookshelves beside it."
+    },
+    {
+      "id": "library",
+      "master": "pexels-7167083.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 7167083,
+        "page": "https://www.pexels.com/photo/interior-of-room-with-bookshelves-7167083/",
+        "photographer": "Max Vakhtbovych",
+        "profile": "https://www.pexels.com/@artbovich/"
+      },
+      "crop": {
+        "left": 1900,
+        "top": 500,
+        "width": 4400,
+        "height": 4380
+      },
+      "retouch": [
+        {
+          "left": 2190,
+          "top": 2190,
+          "width": 440,
+          "height": 350,
+          "blur": 9,
+          "why": "printed words on a book cover"
+        },
+        {
+          "left": 5950,
+          "top": 2570,
+          "width": 340,
+          "height": 510,
+          "blur": 9,
+          "why": "printed title on a book cover"
+        }
+      ],
+      "widths": [
+        640,
+        1024,
+        1600
+      ],
+      "alt": "A wall of dark timber shelving and cupboards lined with sets of books, lit from below and by small reading lamps."
+    },
+    {
+      "id": "armoire",
+      "master": "pexels-19050707.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 19050707,
+        "page": "https://www.pexels.com/photo/wooden-wardrobe-in-living-room-19050707/",
+        "photographer": "Gül Işık",
+        "profile": "https://www.pexels.com/@ekrulila/"
+      },
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 3800,
+        "height": 4672
+      },
+      "widths": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "alt": "A tall panelled timber wardrobe in a living room, beside two pale armchairs and a paper lantern."
+    },
+    {
+      "id": "cardiff",
+      "master": "pexels-5743990.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 5743990,
+        "page": "https://www.pexels.com/photo/empty-road-of-a-city-5743990/",
+        "photographer": "Balazs Bezeczky",
+        "profile": "https://www.pexels.com/@beze/"
+      },
+      "crop": {
+        "left": 0,
+        "top": 250,
+        "width": 3900,
+        "height": 2193
+      },
+      "widths": [
+        640,
+        1024,
+        1600,
+        2048
+      ],
+      "alt": "An empty road in Cardiff in early light, with City Hall’s clock tower and domes above bare trees."
+    }
+  ]
+}

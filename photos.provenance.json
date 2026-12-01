@@ -1,0 +1,478 @@
+{
+  "about": "Provenance of every bundled photograph of bespoke-joinery-company-sample-drawer: real stock photographs from Pexels, each checked on its page (photographer, licence) and in the frame used (no recognisable people, brands, signage or house numbers). Originals are kept unchanged in the collection's git-ignored masters/bespoke-joinery-company-sample-drawer/ folder; sha256 identifies each. Retouching is non-generative only. No photograph here is AI-generated.",
+  "recordedAt": "2026-11-29",
+  "originals": [
+    {
+      "master": "pexels-30907887.jpg",
+      "source": "pexels",
+      "pexelsId": 30907887,
+      "page": "https://www.pexels.com/photo/close-up-of-hand-sawing-wood-indoors-30907887/",
+      "photographer": "Đậu Photograph",
+      "photographerProfile": "https://www.pexels.com/@dauphotographer/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/30907887/pexels-photo-30907887.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 4024,
+      "height": 6048,
+      "sha256": "887090494325b37912d674dcafcca8526b608084e0733674fb9461f9e8f33407",
+      "generated": false,
+      "uses": [
+        {
+          "id": "saw",
+          "crop": {
+            "left": 0,
+            "top": 0,
+            "width": 4024,
+            "height": 5030
+          },
+          "retouch": [],
+          "alt": "A hand holds a board steady on a workbench while a pull saw cuts across its end, in warm workshop light."
+        }
+      ]
+    },
+    {
+      "master": "pexels-7109997.jpg",
+      "source": "pexels",
+      "pexelsId": 7109997,
+      "page": "https://www.pexels.com/photo/a-person-using-a-chisel-7109997/",
+      "photographer": "Daniel Reche",
+      "photographerProfile": "https://www.pexels.com/@daniel-reche-718241/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/7109997/pexels-photo-7109997.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 6000,
+      "height": 4000,
+      "sha256": "b4d005accb12e325dc61180f1b65665ed0a8fbdf7bdbd0c50ccd2e30d4a2a4e1",
+      "generated": false,
+      "uses": [
+        {
+          "id": "chisel",
+          "crop": null,
+          "retouch": [],
+          "alt": "Hands paring a slot in a hardwood rail with a chisel, beside a hand plane, a steel rule and shavings on the bench."
+        }
+      ]
+    },
+    {
+      "master": "pexels-7109995.jpg",
+      "source": "pexels",
+      "pexelsId": 7109995,
+      "page": "https://www.pexels.com/photo/a-person-using-a-wood-planer-7109995/",
+      "photographer": "Daniel Reche",
+      "photographerProfile": "https://www.pexels.com/@daniel-reche-718241/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/7109995/pexels-photo-7109995.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 6000,
+      "height": 4000,
+      "sha256": "d1e7a922c5b1a443c2755e954d1b4fdcac25c33ff0d1cc12463aff08aeabb615",
+      "generated": false,
+      "uses": [
+        {
+          "id": "plane",
+          "crop": {
+            "left": 0,
+            "top": 0,
+            "width": 4500,
+            "height": 3000
+          },
+          "retouch": [],
+          "alt": "Seen from above, two hands push a hand plane along a board; curled shavings lie on the bench beside a chisel and a hammer."
+        }
+      ]
+    },
+    {
+      "master": "pexels-5973911.jpg",
+      "source": "pexels",
+      "pexelsId": 5973911,
+      "page": "https://www.pexels.com/photo/crop-man-using-ruler-in-workshop-5973911/",
+      "photographer": "Ono Kosuki",
+      "photographerProfile": "https://www.pexels.com/@ono-kosuki/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/5973911/pexels-photo-5973911.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 3477,
+      "height": 1981,
+      "sha256": "2a899dbd7ac645b3554eda5fa7d121fe33af5350822addb3043ab5ac080623f6",
+      "generated": false,
+      "uses": [
+        {
+          "id": "marking",
+          "crop": null,
+          "retouch": [],
+          "alt": "Close-up of hands marking a line on a pale timber board with a pencil against a steel rule."
+        }
+      ]
+    },
+    {
+      "master": "pexels-5974333.jpg",
+      "source": "pexels",
+      "pexelsId": 5974333,
+      "page": "https://www.pexels.com/photo/craftsman-smearing-wooden-plank-with-oil-5974333/",
+      "photographer": "Ono Kosuki",
+      "photographerProfile": "https://www.pexels.com/@ono-kosuki/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/5974333/pexels-photo-5974333.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 3936,
+      "height": 2624,
+      "sha256": "e32e13545652fa727a8c25b2c745ad728ddf0154049844af7eba91d3595771c6",
+      "generated": false,
+      "uses": [
+        {
+          "id": "oiling",
+          "crop": null,
+          "retouch": [],
+          "alt": "A hand brushes oil along a pale planed board resting on a wider slab, in afternoon light."
+        }
+      ]
+    },
+    {
+      "master": "pexels-5973920.jpg",
+      "source": "pexels",
+      "pexelsId": 5973920,
+      "page": "https://www.pexels.com/photo/joinery-picking-chisel-in-workshop-5973920/",
+      "photographer": "Ono Kosuki",
+      "photographerProfile": "https://www.pexels.com/@ono-kosuki/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/5973920/pexels-photo-5973920.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 6000,
+      "height": 3593,
+      "sha256": "2a8ceb8e26ffd2b0a3bfb185e6998f98392bc88cc3ec526c8d81dc86e6e4ec76",
+      "generated": false,
+      "uses": [
+        {
+          "id": "chisels",
+          "crop": {
+            "left": 0,
+            "top": 0,
+            "width": 5000,
+            "height": 3593
+          },
+          "retouch": [],
+          "alt": "A hand takes one chisel from a row of seven wooden-handled chisels in a wall rack."
+        }
+      ]
+    },
+    {
+      "master": "pexels-7303850.jpg",
+      "source": "pexels",
+      "pexelsId": 7303850,
+      "page": "https://www.pexels.com/photo/person-opening-a-wooden-cabinet-7303850/",
+      "photographer": "Cup of Couple",
+      "photographerProfile": "https://www.pexels.com/@cup-of-couple/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/7303850/pexels-photo-7303850.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 6720,
+      "height": 4480,
+      "sha256": "c4ed1d14b8df48032f941a7b53157d3a8ecfeefb564bcace69631b716d5def26",
+      "generated": false,
+      "uses": [
+        {
+          "id": "kitchen",
+          "crop": {
+            "left": 1900,
+            "top": 0,
+            "width": 4820,
+            "height": 4480
+          },
+          "retouch": [],
+          "alt": "A hand opens a pale timber wall cupboard of cups and plates above a run of oak-veneered kitchen units and a steel sink."
+        }
+      ]
+    },
+    {
+      "master": "pexels-5033522.jpg",
+      "source": "pexels",
+      "pexelsId": 5033522,
+      "page": "https://www.pexels.com/photo/spoons-inside-a-kitchen-cabinet-5033522/",
+      "photographer": "Luis Kuthe",
+      "photographerProfile": "https://www.pexels.com/@luis-kuthe-3099301/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/5033522/pexels-photo-5033522.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 3068,
+      "height": 2048,
+      "sha256": "0e6b38f4559662dbf08ea93f8a53cd3cacdab9810c4fd4ac6b88d1c4c701436f",
+      "generated": false,
+      "uses": [
+        {
+          "id": "drawer",
+          "crop": {
+            "left": 1315,
+            "top": 723,
+            "width": 1753,
+            "height": 1325
+          },
+          "retouch": [],
+          "alt": "An open drawer in a white kitchen unit, fitted with timber dividers holding spoons."
+        }
+      ]
+    },
+    {
+      "master": "pexels-8175333.jpg",
+      "source": "pexels",
+      "pexelsId": 8175333,
+      "page": "https://www.pexels.com/photo/a-close-up-shot-of-glass-jars-on-shelves-8175333/",
+      "photographer": "Ron Lach",
+      "photographerProfile": "https://www.pexels.com/@ron-lach/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/8175333/pexels-photo-8175333.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 4018,
+      "height": 6027,
+      "sha256": "5fe3faa4a08245ebab6b730edeb63161ebe0ed6577b7a1df45d0dbd02104d824",
+      "generated": false,
+      "uses": [
+        {
+          "id": "larder",
+          "crop": null,
+          "retouch": [],
+          "alt": "Glass jars of salt and walnuts and a stack of dark plates on two pale plywood cupboard shelves."
+        }
+      ]
+    },
+    {
+      "master": "pexels-6835056.jpg",
+      "source": "pexels",
+      "pexelsId": 6835056,
+      "page": "https://www.pexels.com/photo/tv-and-fireplace-in-room-6835056/",
+      "photographer": "Curtis Adams",
+      "photographerProfile": "https://www.pexels.com/@curtis-adams-1694007/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/6835056/pexels-photo-6835056.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 5472,
+      "height": 3648,
+      "sha256": "3308469355da08972d06dfe8248346f6e0e1117a0bff1cdae86f5bfdcd6d0e78",
+      "generated": false,
+      "uses": [
+        {
+          "id": "alcove",
+          "crop": {
+            "left": 3010,
+            "top": 0,
+            "width": 2462,
+            "height": 3648
+          },
+          "retouch": [],
+          "alt": "A white painted alcove unit beside a fireplace: open shelves with plants and jars above cupboards with black handles."
+        }
+      ]
+    },
+    {
+      "master": "pexels-28345539.jpg",
+      "source": "pexels",
+      "pexelsId": 28345539,
+      "page": "https://www.pexels.com/photo/stone-fireplace-28345539/",
+      "photographer": "Vale Bocchi",
+      "photographerProfile": "https://www.pexels.com/@valebocchi/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/28345539/pexels-photo-28345539.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 4160,
+      "height": 6240,
+      "sha256": "20e5d7d0f06f720d241f93a92b85498f412d934aecec3ff9585a42721b210578",
+      "generated": false,
+      "uses": [
+        {
+          "id": "chimney",
+          "crop": {
+            "left": 0,
+            "top": 420,
+            "width": 4160,
+            "height": 4400
+          },
+          "retouch": [
+            {
+              "left": 3340,
+              "top": 1800,
+              "width": 515,
+              "height": 250,
+              "blur": 14,
+              "why": "printed titles on two book spines"
+            }
+          ],
+          "alt": "Built-in shelves, plastered and painted, in the recess beside a fireplace with a rough timber beam for a mantel, a stone jamb and a stone hearth."
+        }
+      ]
+    },
+    {
+      "master": "pexels-6585750.jpg",
+      "source": "pexels",
+      "pexelsId": 6585750,
+      "page": "https://www.pexels.com/photo/interior-of-wardrobe-with-many-shelves-6585750/",
+      "photographer": "Max Vakhtbovych",
+      "photographerProfile": "https://www.pexels.com/@artbovich/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/6585750/pexels-photo-6585750.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 7360,
+      "height": 4912,
+      "sha256": "cb0d6eb6e686f00fa1c0cb8a45e30deac91bdef44c2361eaf76c9863fe1bdb25",
+      "generated": false,
+      "uses": [
+        {
+          "id": "dressing",
+          "crop": null,
+          "retouch": [],
+          "alt": "An empty walk-in dressing room: dark grey cabinetry with pale timber shelves, rows of drawers and a lit hanging space."
+        }
+      ]
+    },
+    {
+      "master": "pexels-6585605.jpg",
+      "source": "pexels",
+      "pexelsId": 6585605,
+      "page": "https://www.pexels.com/photo/interior-of-modern-room-with-wooden-cabinet-and-shelves-6585605/",
+      "photographer": "Max Vakhtbovych",
+      "photographerProfile": "https://www.pexels.com/@artbovich/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/6585605/pexels-photo-6585605.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 7360,
+      "height": 4912,
+      "sha256": "f1a114b29e364920a79a6850247e3dd08feada2729e9a57378d373006da0648f",
+      "generated": false,
+      "uses": [
+        {
+          "id": "tall-cupboard",
+          "crop": {
+            "left": 2700,
+            "top": 600,
+            "width": 3100,
+            "height": 4000
+          },
+          "retouch": [],
+          "alt": "A tall deep-blue cupboard with timber edges beside a column of floating timber shelves in a pale, empty room."
+        }
+      ]
+    },
+    {
+      "master": "pexels-15226810.jpg",
+      "source": "pexels",
+      "pexelsId": 15226810,
+      "page": "https://www.pexels.com/photo/bench-seat-with-a-bookshelf-in-a-window-bay-15226810/",
+      "photographer": "Rahul Pundir",
+      "photographerProfile": "https://www.pexels.com/@rahul-pundir-1268037/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/15226810/pexels-photo-15226810.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 4000,
+      "height": 6000,
+      "sha256": "c8ac55e7190a74470aed26d29acb412bdc09498f73fd1e4fb76fe98620288703",
+      "generated": false,
+      "uses": [
+        {
+          "id": "window-seat",
+          "crop": null,
+          "retouch": [],
+          "alt": "A cushioned window seat built into a bay, with a stack of square bookshelves beside it."
+        }
+      ]
+    },
+    {
+      "master": "pexels-7167083.jpg",
+      "source": "pexels",
+      "pexelsId": 7167083,
+      "page": "https://www.pexels.com/photo/interior-of-room-with-bookshelves-7167083/",
+      "photographer": "Max Vakhtbovych",
+      "photographerProfile": "https://www.pexels.com/@artbovich/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/7167083/pexels-photo-7167083.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 6764,
+      "height": 4880,
+      "sha256": "835644238ce033e6fa1c78c477f9a938009ff4bc0fa5c5beab87e7e351419540",
+      "generated": false,
+      "uses": [
+        {
+          "id": "library",
+          "crop": {
+            "left": 1900,
+            "top": 500,
+            "width": 4400,
+            "height": 4380
+          },
+          "retouch": [
+            {
+              "left": 2190,
+              "top": 2190,
+              "width": 440,
+              "height": 350,
+              "blur": 9,
+              "why": "printed words on a book cover"
+            },
+            {
+              "left": 5950,
+              "top": 2570,
+              "width": 340,
+              "height": 510,
+              "blur": 9,
+              "why": "printed title on a book cover"
+            }
+          ],
+          "alt": "A wall of dark timber shelving and cupboards lined with sets of books, lit from below and by small reading lamps."
+        }
+      ]
+    },
+    {
+      "master": "pexels-19050707.jpg",
+      "source": "pexels",
+      "pexelsId": 19050707,
+      "page": "https://www.pexels.com/photo/wooden-wardrobe-in-living-room-19050707/",
+      "photographer": "Gül Işık",
+      "photographerProfile": "https://www.pexels.com/@ekrulila/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/19050707/pexels-photo-19050707.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 7008,
+      "height": 4672,
+      "sha256": "4871d6930bab4e7f35dc54e5689e84a2a97cb00b1c96769b0e0cb0602a911704",
+      "generated": false,
+      "uses": [
+        {
+          "id": "armoire",
+          "crop": {
+            "left": 0,
+            "top": 0,
+            "width": 3800,
+            "height": 4672
+          },
+          "retouch": [],
+          "alt": "A tall panelled timber wardrobe in a living room, beside two pale armchairs and a paper lantern."
+        }
+      ]
+    },
+    {
+      "master": "pexels-5743990.jpg",
+      "source": "pexels",
+      "pexelsId": 5743990,
+      "page": "https://www.pexels.com/photo/empty-road-of-a-city-5743990/",
+      "photographer": "Balazs Bezeczky",
+      "photographerProfile": "https://www.pexels.com/@beze/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/5743990/pexels-photo-5743990.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 4293,
+      "height": 2862,
+      "sha256": "b2c8852d0b71ae2f340d8c8c03fda30886f90655514cb356a11daad52219c089",
+      "generated": false,
+      "uses": [
+        {
+          "id": "cardiff",
+          "crop": {
+            "left": 0,
+            "top": 250,
+            "width": 3900,
+            "height": 2193
+          },
+          "retouch": [],
+          "alt": "An empty road in Cardiff in early light, with City Hall’s clock tower and domes above bare trees."
+        }
+      ]
+    }
+  ]
+}
