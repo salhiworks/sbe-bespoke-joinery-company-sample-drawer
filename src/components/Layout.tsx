@@ -29,7 +29,7 @@ export function Wordmark({ name }: { name: string }) {
     <span className="wordmark">
       <Mark />
       <span className="wordmark-name">
-        <span className="wordmark-first">{first}</span>
+        <span className={`wordmark-first${first.length > 12 ? ' long-word' : ''}`}>{first}</span>
         {rest ? <span className="wordmark-rest"> {rest}</span> : null}
       </span>
     </span>
